@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KPQMQ9KB');</script>
+<!-- End Google Tag Manager -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caminhão Pipa 24h | GV Locações - Sete Lagoas e Região</title>
+    <meta name="description" content="Aluguel de Caminhão Pipa 24h em Sete Lagoas, BH e Região. Água potável e não potável para obras, empresas e abastecimento emergencial. Orçamento rápido via WhatsApp.">
+    
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons via CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="text-slate-800 bg-slate-50 min-h-screen">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KPQMQ9KB"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    <!-- HEADER / NAVBAR -->
+    <header class="bg-slate-900 text-white sticky top-0 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo area -->
+                <div class="flex items-center gap-2">
+                    <i data-lucide="truck" class="h-8 w-8 text-yellow-400"></i>
+                    <div>
+                        <span class="font-bold text-xl tracking-tight block leading-tight">GV LOCAÇÕES</span>
+                        <span class="text-[10px] text-yellow-400 tracking-wider font-semibold uppercase">Soluções em Água</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#servicos" class="text-sm font-medium hover:text-yellow-400 transition-colors">Serviços</a>
+                    <a href="#vantagens" class="text-sm font-medium hover:text-yellow-400 transition-colors">Vantagens</a>
+                    <div class="flex items-center gap-1 text-sm font-medium text-slate-300">
+                        <i data-lucide="clock" class="h-4 w-4 text-yellow-400"></i> Disponível 24h
+                    </div>
+                    <button onclick="openWhatsApp()" class="bg-yellow-400 text-slate-900 px-6 py-2 rounded font-bold hover:bg-yellow-300 transition-colors flex items-center gap-2">
+                        <i data-lucide="message-circle" class="h-4 w-4"></i>
+                        COTAÇÃO RÁPIDA
+                    </button>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="btn-mobile-menu" class="text-white hover:text-yellow-400 focus:outline-none">
+                        <i data-lucide="menu" id="icon-menu" class="h-6 w-6"></i>
+                        <i data-lucide="x" id="icon-close" class="h-6 w-6 hidden"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Nav (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-800 px-4 pt-2 pb-4 space-y-3">
+            <a href="#servicos" onclick="toggleMobileMenu()" class="block text-base font-medium hover:text-yellow-400">Serviços</a>
+            <a href="#vantagens" onclick="toggleMobileMenu()" class="block text-base font-medium hover:text-yellow-400">Vantagens</a>
+            <button onclick="openWhatsApp()" class="w-full text-center bg-yellow-400 text-slate-900 px-6 py-3 rounded font-bold mt-4">
+                FALAR NO WHATSAPP
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION WITH FORM -->
+    <section class="relative bg-slate-900 pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden">
+        <!-- Background Image Overlay -->
+        <div class="absolute inset-0 z-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1541888087425-ce81df8219fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Caminhão pipa trabalhando" class="w-full h-full object-cover">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
+                
+                <!-- Hero Copy -->
+                <div class="lg:col-span-7 text-center lg:text-left mb-12 lg:mb-0">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-yellow-400 text-sm font-semibold mb-6">
+                        <i data-lucide="map-pin" class="h-4 w-4"></i> Sete Lagoas, BH e Região
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight mb-6">
+                        Faltou água? <br>
+                        <span class="text-yellow-400">Caminhão Pipa 24h</span> com entrega rápida.
+                    </h1>
+                    <p class="text-lg text-slate-300 mb-8 max-w-2xl mx-auto lg:mx-0">
+                        Água potável e não potável na medida certa para sua empresa, obra ou residência. Frota própria de 2.000L a 20.000L. Agilidade e segurança que fazem a diferença.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <button onclick="openWhatsApp()" class="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded font-bold text-lg transition-all flex items-center justify-center gap-2 shadow-lg shadow-green-500/30">
+                            <i data-lucide="message-circle" class="h-6 w-6"></i>
+                            Orçamento via WhatsApp
+                        </button>
+                    </div>
+
+                    <div class="mt-8 flex items-center justify-center lg:justify-start gap-6 text-sm text-slate-400">
+                        <span class="flex items-center gap-1"><i data-lucide="check-circle" class="h-4 w-4 text-green-400"></i> Frota Revisada</span>
+                        <span class="flex items-center gap-1"><i data-lucide="check-circle" class="h-4 w-4 text-green-400"></i> Água Certificada</span>
+                    </div>
+                </div>
+
+                <!-- Lead Capture Form -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white rounded-xl shadow-2xl p-6 sm:p-8 border-t-4 border-yellow-400">
+                        <h3 class="text-2xl font-bold text-slate-900 mb-2">Agende seu Abastecimento</h3>
+                        <p class="text-slate-500 mb-6 text-sm">Preencha rapidamente para verificarmos a disponibilidade na sua região.</p>
+
+                        <!-- Success Message (Hidden by default) -->
+                        <div id="form-success" class="hidden bg-green-50 text-green-800 p-6 rounded-lg text-center border border-green-200">
+                            <i data-lucide="check-circle" class="h-12 w-12 text-green-500 mx-auto mb-3"></i>
+                            <h4 class="text-lg font-bold mb-2">Recebemos seu pedido!</h4>
+                            <p class="text-sm mb-4">Nossa equipe entrará em contato em instantes.</p>
+                            <button onclick="openWhatsApp()" class="text-green-700 font-semibold underline hover:text-green-800">
+                                Prefere não esperar? Fale no WhatsApp
+                            </button>
+                        </div>
+
+                        <!-- Form -->
+                        <form id="lead-form" class="space-y-4">
+                            <div>
+                                <label for="nome" class="block text-sm font-medium text-slate-700 mb-1">Seu Nome ou Empresa</label>
+                                <input type="text" id="nome" required class="w-full px-4 py-3 rounded border border-slate-300 focus:ring-2 focus:ring-yellow-400 focus:border-yellow-400 outline-none transition-all" placeholder="Ex: João Silva">
+                            </div>
+                            <div>
+                                <label for="cep" class="block text-sm font-medium text-slate-700 mb-1">CEP do Local de Entrega</label>
+                                <input type="text" id="cep" required maxlength="9" class="w-full px-4 py-3 rounded border border-slate-300 focus:ring-2 focus:ring-yellow-400 focus:border-yellow-400 outline-none transition-all" placeholder="00000-000">
+                            </div>
+                            <div>
+                                <label for="prazo" class="block text-sm font-medium text-slate-700 mb-1">Quando precisa da água?</label>
+                                <select id="prazo" required class="w-full px-4 py-3 rounded border border-slate-300 focus:ring-2 focus:ring-yellow-400 focus:border-yellow-400 outline-none bg-white transition-all">
+                                    <option value="">Selecione a urgência...</option>
+                                    <option value="imediato">Emergência (Imediatamente)</option>
+                                    <option value="hoje">Ainda Hoje</option>
+                                    <option value="7dias">Nos próximos 7 dias</option>
+                                    <option value="30dias">Planejamento (Até 30 dias)</option>
+                                </select>
+                            </div>
+                            <button type="submit" id="btn-submit" class="w-full bg-slate-900 text-yellow-400 font-bold text-lg py-4 rounded hover:bg-slate-800 transition-colors mt-2 disabled:opacity-70 flex justify-center items-center gap-2">
+                                <span>VERIFICAR DISPONIBILIDADE</span>
+                            </button>
+                            <p class="text-xs text-center text-slate-400 mt-4">
+                                Seus dados estão seguros. Não enviamos spam.
+                            </p>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS SECTION -->
+    <section class="bg-white py-10 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="p-4">
+                    <div class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-1">+5 Anos</div>
+                    <div class="text-xs tracking-widest text-slate-500 uppercase font-semibold">De Experiência</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-1">24H</div>
+                    <div class="text-xs tracking-widest text-slate-500 uppercase font-semibold">Atendimento Total</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-1">100%</div>
+                    <div class="text-xs tracking-widest text-slate-500 uppercase font-semibold">Água Certificada</div>
+                </div>
+                <div class="p-4">
+                    <div class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-1">0Km</div>
+                    <div class="text-xs tracking-widest text-slate-500 uppercase font-semibold">Frota Nova</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES PORTFOLIO -->
+    <section id="servicos" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Nossas Soluções em Água</h2>
+                <p class="text-slate-600 text-lg">Atendemos diversas demandas com veículos equipados de 2.000 a 20.000 litros, bombas de alta pressão e bicos espargidores.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow border border-slate-100">
+                    <div class="h-48 bg-slate-200 relative">
+                        <img src="https://images.unsplash.com/photo-1508873535684-275624d75467?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Obras" class="w-full h-full object-cover">
+                        <div class="absolute top-4 left-4 bg-slate-900 text-white text-xs font-bold px-3 py-1 rounded">OBRAS & VIAS</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Umectação e Terraplanagem</h3>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start gap-2 text-slate-600 text-sm"><i data-lucide="check-circle" class="h-4 w-4 text-yellow-500 shrink-0 mt-0.5"></i> Controle de poeira em obras</li>
+                            <li class="flex items-start gap-2 text-slate-600 text-sm"><i data-lucide="check-circle" class="h-4 w-4 text-yellow-500 shrink-0 mt-0.5"></i> Compactação de solo</li>
+                            <li class="flex items-start gap-2 text-slate-600 text-sm"><i data-lucide="check-circle" class="h-4 w-4 text-yellow-500 shrink-0 mt-0.5"></i> Limpeza de asfalto e galpões</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow border border-slate-100">
+                    <div class="h-48 bg-slate-200 relative">
+                        <img src="https://images.unsplash.com/photo-1563600572714-25e2439c2794?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Água Potável" class="w-full h-full object-cover">
+                        <div class="absolute top-4 left-4 bg-slate-900 text-white text-xs font-bold px-3 py-1 rounded">ÁGUA POTÁVEL</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Abastecimento de Reservatórios</h3>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start gap-2 text-slate-600 text-sm"><i data-lucide="check-circle" class="h-4 w-4 text-yellow-500 shrink-0 mt-0.5"></i> Caixas d'água de condomínios</li>
+                            <li class="flex items-start gap-2 text-slate-600 text-sm"><i data-lucide="check-circle" class="h-4 w-4 text-yellow-500 shrink-0 mt-0.5"></i> Hospitais, hotéis e indústrias</li>
+                            <li class="flex items-start gap-2 text-slate-600 text-sm"><i data-lucide="check-circle" class="h-4 w-4 text-yellow-500 shrink-0 mt-0.5"></i> Água testada e com laudo técnico</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition-shadow border border-slate-100">
+                    <div class="h-48 bg-slate-200 relative">
+                        <img src="https://images.unsplash.com/photo-1576013466545-21d1e43e7428?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Piscinas e Eventos" class="w-full h-full object-cover">
+                        <div class="absolute top-4 left-4 bg-slate-900 text-white text-xs font-bold px-3 py-1 rounded">LAZER E EVENTOS</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Piscinas e Eventos</h3>
+                        <ul class="space-y-2 mb-6">
+                            <li class="flex items-start gap-2 text-slate-600 text-sm"><i data-lucide="check-circle" class="h-4 w-4 text-yellow-500 shrink-0 mt-0.5"></i> Enchimento rápido de piscinas</li>
+                            <li class="flex items-start gap-2 text-slate-600 text-sm"><i data-lucide="check-circle" class="h-4 w-4 text-yellow-500 shrink-0 mt-0.5"></i> Abastecimento para grandes eventos</li>
+                            <li class="flex items-start gap-2 text-slate-600 text-sm"><i data-lucide="check-circle" class="h-4 w-4 text-yellow-500 shrink-0 mt-0.5"></i> Chuveirões e testes de impermeabilização</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <button onclick="openWhatsApp()" class="inline-flex items-center gap-2 text-slate-900 font-bold border-b-2 border-yellow-400 hover:text-yellow-600 transition-colors pb-1">
+                    Ver todos os serviços <i data-lucide="truck" class="h-4 w-4"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US (VANTAGENS) -->
+    <section id="vantagens" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+                
+                <div class="mb-12 lg:mb-0">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Por que a GV Locações é a melhor escolha?</h2>
+                    <p class="text-slate-400 mb-8 text-lg">Quem já precisou de abastecimento emergencial sabe: agilidade e segurança fazem toda a diferença. A GV entrega exatamente isso.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="bg-slate-800 p-3 rounded-lg h-fit">
+                                <i data-lucide="clock" class="h-6 w-6 text-yellow-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">Atendimento Emergencial 24h</h4>
+                                <p class="text-slate-400 text-sm">Faltou água de madrugada? Nossa equipe de plantão está pronta para despachar o caminhão imediatamente para sua localização.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4">
+                            <div class="bg-slate-800 p-3 rounded-lg h-fit">
+                                <i data-lucide="shield-check" class="h-6 w-6 text-yellow-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">Qualidade e Certificação</h4>
+                                <p class="text-slate-400 text-sm">Água potável rigorosamente testada e caminhões com tanques higienizados frequentemente, garantindo a saúde e segurança.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="bg-slate-800 p-3 rounded-lg h-fit">
+                                <i data-lucide="droplet" class="h-6 w-6 text-yellow-400"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-1">Capacidade sob Demanda</h4>
+                                <p class="text-slate-400 text-sm">Não importa o tamanho da sua necessidade. Temos veículos de 2.000, 10.000 até 20.000 litros em frota própria e revisada.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial / Social Proof -->
+                <div class="bg-slate-800 rounded-2xl p-8 border border-slate-700 relative">
+                    <div class="absolute -top-4 -left-4 text-6xl text-yellow-400 opacity-50 font-serif">"</div>
+                    <p class="text-xl text-slate-200 italic mb-6 relative z-10">
+                        "Quem já precisou de abastecimento emergencial sabe: agilidade e segurança fazem toda a diferença. A GV entrega exatamente isso! Salvaram nossa obra na semana passada."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="h-12 w-12 bg-slate-600 rounded-full flex items-center justify-center font-bold text-lg">M</div>
+                        <div>
+                            <div class="font-bold text-white">Melissa Rocha</div>
+                            <div class="text-sm text-yellow-400">Cliente Local - Sete Lagoas</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BOTTOM CTA -->
+    <section class="py-20 bg-yellow-400">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-slate-900 mb-6">Precisa de água agora?</h2>
+            <p class="text-xl text-slate-800 mb-10 font-medium">Não pare sua produção ou obra. Peça agora pelo WhatsApp e garantimos a entrega mais rápida da região.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <button onclick="openWhatsApp()" class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg font-bold text-xl transition-all flex items-center justify-center gap-3 shadow-xl">
+                    <i data-lucide="message-circle" class="h-7 w-7"></i>
+                    CHAMAR NO WHATSAPP
+                </button>
+                <a href="tel:+5531999999999" class="bg-slate-900 hover:bg-slate-800 text-white px-8 py-4 rounded-lg font-bold text-xl transition-all flex items-center justify-center gap-3 shadow-xl">
+                    <i data-lucide="phone" class="h-6 w-6"></i>
+                    LIGAR AGORA
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <i data-lucide="truck" class="h-6 w-6 text-yellow-400"></i>
+                        <span class="font-bold text-lg text-white tracking-tight">GV LOCAÇÕES</span>
+                    </div>
+                    <p class="text-sm mb-4">Soluções completas em locações e serviços de caminhão pipa, guindaste articulado e hidrojato. Atendimento industrial e emergencial.</p>
+                    <div class="text-sm">
+                        <strong>CNPJ:</strong> 00.000.000/0001-00 <br>
+                        <em>(Empresa certificada)</em>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Atendimento</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start gap-2"><i data-lucide="map-pin" class="h-5 w-5 text-slate-500 shrink-0"></i> Base própria em Sete Lagoas, MG. Atendemos BH e toda região.</li>
+                        <li class="flex items-center gap-2"><i data-lucide="phone" class="h-5 w-5 text-slate-500 shrink-0"></i> (31) 99999-9999</li>
+                        <li class="flex items-center gap-2"><i data-lucide="clock" class="h-5 w-5 text-slate-500 shrink-0"></i> Plantão 24 Horas</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Serviços Rápidos</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-yellow-400 transition-colors">Água para Obras</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition-colors">Abastecimento de Caixas d'água</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition-colors">Enchimento de Piscinas</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition-colors">Controle de Poeira</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-800 mt-12 pt-8 text-center text-xs flex flex-col md:flex-row justify-between items-center gap-4">
+                <p>&copy; <span id="current-year"></span> GV Locações. Todos os direitos reservados.</p>
+                <p>Desenvolvido para alta performance e conversão.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <button onclick="openWhatsApp()" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 hover:scale-110 transition-all z-50 flex items-center justify-center animate-bounce group" aria-label="Falar no WhatsApp">
+        <i data-lucide="message-circle" class="h-8 w-8"></i>
+        <!-- Tooltip -->
+        <span class="absolute right-full mr-4 bg-slate-900 text-white text-xs font-bold px-3 py-2 rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">
+            Precisa de água? Fale conosco!
+        </span>
+    </button>
+
+    <!-- INTERACTIVE SCRIPTS -->
+    <script>
+        // Inicializa os ícones do Lucide
+        lucide.createIcons();
+
+        // Configurações do WhatsApp
+        const WHATSAPP_NUMBER = "5531999999999"; // Substitua pelo seu número
+        const DEFAULT_MESSAGE = "Olá! Vim pelo site e gostaria de um orçamento para caminhão pipa.";
+
+        // Função para abrir o WhatsApp
+        function openWhatsApp() {
+            const encodedMessage = encodeURIComponent(DEFAULT_MESSAGE);
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`, '_blank');
+        }
+
+        // Função do Menu Mobile
+        const btnMobileMenu = document.getElementById('btn-mobile-menu');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconMenu = document.getElementById('icon-menu');
+        const iconClose = document.getElementById('icon-close');
+
+        function toggleMobileMenu() {
+            mobileMenu.classList.toggle('hidden');
+            iconMenu.classList.toggle('hidden');
+            iconClose.classList.toggle('hidden');
+        }
+
+        btnMobileMenu.addEventListener('click', toggleMobileMenu);
+
+        // Função de envio de formulário (Simulação)
+        const leadForm = document.getElementById('lead-form');
+        const btnSubmit = document.getElementById('btn-submit');
+        const formSuccess = document.getElementById('form-success');
+
+        leadForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Estado de carregamento
+            const originalBtnText = btnSubmit.innerHTML;
+            btnSubmit.innerHTML = '<span>Enviando...</span>';
+            btnSubmit.disabled = true;
+
+            // Simula uma chamada de API (1.5s)
+            setTimeout(() => {
+                // Esconde o form e mostra sucesso
+                leadForm.classList.add('hidden');
+                formSuccess.classList.remove('hidden');
+            }, 1500);
+        });
+
+        // Configurar o ano dinâmico no rodapé
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
