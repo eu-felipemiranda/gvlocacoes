@@ -30,6 +30,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             scroll-behavior: smooth;
         }
     </style>
+<!-- Google Ads (The One Agency): conversão de contato no WhatsApp -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17670627427"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-17670627427');
+  window.gvConversaoWhats = function () {
+    gtag('event', 'conversion', {'send_to': 'AW-17670627427/8UW6CIq4n7EbEOPAgepB', 'value': 1.0, 'currency': 'BRL'});
+  };
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="wa.me"], a[href*="api.whatsapp.com"]');
+    if (a) window.gvConversaoWhats();
+  }, true);
+</script>
+<!-- Fim Google Ads (The One Agency) -->
 </head>
 <body class="text-slate-800 bg-slate-50 min-h-screen">
 <!-- Google Tag Manager (noscript) -->
@@ -127,8 +143,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         <!-- Success Message (Hidden by default) -->
                         <div id="form-success" class="hidden bg-green-50 text-green-800 p-6 rounded-lg text-center border border-green-200">
                             <i data-lucide="check-circle" class="h-12 w-12 text-green-500 mx-auto mb-3"></i>
-                            <h4 class="text-lg font-bold mb-2">Recebemos seu pedido!</h4>
-                            <p class="text-sm mb-4">Nossa equipe entrará em contato em instantes.</p>
+                            <h4 class="text-lg font-bold mb-2">Quase lá!</h4>
+                            <p class="text-sm mb-4">Abrimos o WhatsApp com seus dados. É só tocar em enviar para receber o orçamento.</p>
                             <button onclick="openWhatsApp()" class="text-green-700 font-semibold underline hover:text-green-800">
                                 Prefere não esperar? Fale no WhatsApp
                             </button>
@@ -300,19 +316,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                 </div>
 
-                <!-- Testimonial / Social Proof -->
-                <div class="bg-slate-800 rounded-2xl p-8 border border-slate-700 relative">
-                    <div class="absolute -top-4 -left-4 text-6xl text-yellow-400 opacity-50 font-serif">"</div>
-                    <p class="text-xl text-slate-200 italic mb-6 relative z-10">
-                        "Quem já precisou de abastecimento emergencial sabe: agilidade e segurança fazem toda a diferença. A GV entrega exatamente isso! Salvaram nossa obra na semana passada."
-                    </p>
-                    <div class="flex items-center gap-4">
-                        <div class="h-12 w-12 bg-slate-600 rounded-full flex items-center justify-center font-bold text-lg">M</div>
-                        <div>
-                            <div class="font-bold text-white">Melissa Rocha</div>
-                            <div class="text-sm text-yellow-400">Cliente Local - Sete Lagoas</div>
-                        </div>
-                    </div>
+                <!-- Como pedir -->
+                <div class="bg-slate-800 rounded-2xl p-8 border border-slate-700">
+                    <h3 class="text-2xl font-bold text-white mb-6">Como pedir seu caminhão pipa</h3>
+                    <ol class="space-y-5">
+                        <li class="flex gap-4">
+                            <span class="h-9 w-9 shrink-0 bg-yellow-400 text-slate-900 rounded-full flex items-center justify-center font-bold">1</span>
+                            <p class="text-slate-300"><strong class="text-white">Chame no WhatsApp</strong> e informe o local de entrega e a quantidade de água.</p>
+                        </li>
+                        <li class="flex gap-4">
+                            <span class="h-9 w-9 shrink-0 bg-yellow-400 text-slate-900 rounded-full flex items-center justify-center font-bold">2</span>
+                            <p class="text-slate-300"><strong class="text-white">Receba o orçamento</strong> com o caminhão adequado (de 2.000 a 20.000 litros).</p>
+                        </li>
+                        <li class="flex gap-4">
+                            <span class="h-9 w-9 shrink-0 bg-yellow-400 text-slate-900 rounded-full flex items-center justify-center font-bold">3</span>
+                            <p class="text-slate-300"><strong class="text-white">Entrega agendada</strong> no dia e horário combinados, inclusive em emergências.</p>
+                        </li>
+                    </ol>
+                    <p class="text-sm text-slate-400 mt-6">Base própria em Sete Lagoas: Av. Otávio Campelo Ribeiro, 3801 - Eldorado.</p>
                 </div>
 
             </div>
@@ -348,8 +369,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </div>
                     <p class="text-sm mb-4">Soluções completas em locações e serviços de caminhão pipa, guindaste articulado e hidrojato. Atendimento industrial e emergencial.</p>
                     <div class="text-sm">
-                        <strong>CNPJ:</strong> 00.000.000/0001-00 <br>
-                        <em>(Empresa certificada)</em>
+                        <strong>Base operacional:</strong><br>
+                        Av. Otávio Campelo Ribeiro, 3801 - Eldorado<br>
+                        Sete Lagoas - MG, CEP 35702-153
                     </div>
                 </div>
                 
@@ -401,6 +423,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         // Função para abrir o WhatsApp
         function openWhatsApp() {
             const encodedMessage = encodeURIComponent(DEFAULT_MESSAGE);
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({ 'event': 'whatsapp_click', 'servico': 'caminhao_pipa' });
+            if (window.gvConversaoWhats) window.gvConversaoWhats();
             window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodedMessage}`, '_blank');
         }
 
@@ -418,25 +443,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         btnMobileMenu.addEventListener('click', toggleMobileMenu);
 
-        // Função de envio de formulário (Simulação)
+        // Envio do formulário: abre o WhatsApp com os dados preenchidos
         const leadForm = document.getElementById('lead-form');
-        const btnSubmit = document.getElementById('btn-submit');
         const formSuccess = document.getElementById('form-success');
+        const PRAZOS = { imediato: 'Emergência (imediatamente)', hoje: 'Ainda hoje',
+                         '7dias': 'Nos próximos 7 dias', '30dias': 'Planejamento (até 30 dias)' };
 
         leadForm.addEventListener('submit', function(e) {
             e.preventDefault();
-            
-            // Estado de carregamento
-            const originalBtnText = btnSubmit.innerHTML;
-            btnSubmit.innerHTML = '<span>Enviando...</span>';
-            btnSubmit.disabled = true;
+            const nome = document.getElementById('nome').value.trim();
+            const cep = document.getElementById('cep').value.trim();
+            const prazo = PRAZOS[document.getElementById('prazo').value] || '';
+            const mensagem = `Olá! Vim pelo site e quero um orçamento de caminhão pipa.\n` +
+                             `Nome/Empresa: ${nome}\nCEP da entrega: ${cep}\nQuando preciso: ${prazo}`;
 
-            // Simula uma chamada de API (1.5s)
-            setTimeout(() => {
-                // Esconde o form e mostra sucesso
-                leadForm.classList.add('hidden');
-                formSuccess.classList.remove('hidden');
-            }, 1500);
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({ 'event': 'form_whatsapp_submit', 'servico': 'caminhao_pipa', 'lead_prazo': prazo });
+
+            if (window.gvConversaoWhats) window.gvConversaoWhats();
+            window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(mensagem)}`, '_blank');
+            leadForm.classList.add('hidden');
+            formSuccess.classList.remove('hidden');
         });
 
         // Configurar o ano dinâmico no rodapé
